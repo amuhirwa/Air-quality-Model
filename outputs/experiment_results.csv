@@ -1,0 +1,18 @@
+experiment_id,description,model_name,optimizer,learning_rate,batch_size,epochs_trained,train_rmse,val_rmse,overfitting_ratio
+10,"GRU model [64,32], baseline configuration",gru_model,<keras.src.optimizers.adam.Adam object at 0x0000025E24ED1750>,9e-05,32,9,0.37,0.56,1.5
+1,"Baseline Simple LSTM, lr=0.001, batch=32",simple_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24E31110>,9e-05,32,15,0.46,0.58,1.269
+11,"GRU model [128,64], lr=0.0005, dropout=0.3",gru_model,<keras.src.optimizers.adam.Adam object at 0x0000025E24E83DD0>,4.5e-05,64,11,0.39,0.59,1.492
+13,"CNN-LSTM hybrid, 64 filters, kernel=3",cnn_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24B58C10>,2.7e-05,32,13,0.36,0.59,1.66
+14,"CNN-LSTM, 32 filters, kernel=5, lr=0.0015",cnn_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24B58B10>,4e-05,64,13,0.42,0.6,1.424
+15,"CNN-LSTM, 128 filters, RMSprop, batch=16",cnn_lstm,<keras.src.optimizers.rmsprop.RMSprop object at 0x0000025E24B5AD50>,9e-05,16,7,0.51,0.61,1.211
+6,"Deep LSTM [32,16], RMSprop, lr=0.002, batch=128",deep_lstm,<keras.src.optimizers.rmsprop.RMSprop object at 0x0000025E24B69990>,0.00018,128,9,0.48,0.62,1.274
+16,"Deep LSTM [96,48], RMSE loss, lr=0.0012",deep_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24BB04D0>,1e-05,48,39,0.66,0.84,1.285
+7,"Bidirectional LSTM, 64 units, lr=0.001",bidirectional_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24B6B950>,9e-05,32,24,0.82,0.91,1.111
+8,"Bidirectional LSTM, Huber loss, lr=0.003",bidirectional_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24F4E990>,8.1e-05,64,13,0.81,0.92,1.133
+4,"Deep LSTM [64,32], lr=0.001, dropout=0.2",deep_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24ED5450>,2.7e-05,32,17,0.9,0.94,1.052
+5,"Deep LSTM [128,64,32], lr=0.0008, dropout=0.3",deep_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24B68510>,2e-06,64,36,1.14,0.96,0.846
+3,"Simple LSTM, MAE loss, lr=0.0005, batch=16",simple_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24EFCB90>,4.5e-05,16,12,1.01,0.97,0.96
+17,"Attention LSTM, 64 units, baseline config",attention_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24BB3ED0>,9e-05,32,16,0.95,0.97,1.012
+18,"Large Simple LSTM, 256 units, high dropout",simple_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24B89B90>,8e-06,8,18,8.22,6.01,0.731
+2,"Simple LSTM, larger units, lr=0.005, batch=64",simple_lstm,<keras.src.optimizers.adam.Adam object at 0x0000025E24E5C7D0>,0.00045,64,7,37.14,14.76,0.397
+9,"Bidirectional LSTM, SGD optimizer, lr=0.01",bidirectional_lstm,<keras.src.optimizers.sgd.SGD object at 0x0000025E24F42950>,0.0009,16,6,,,

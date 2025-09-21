@@ -1,0 +1,765 @@
+
+============================================================
+SYSTEMATIC EXPERIMENTATION FRAMEWORK
+============================================================
+DESIGNING 15+ COMPREHENSIVE EXPERIMENTS:
+--------------------------------------------
+
+STARTING EXPERIMENTAL RUNS:
+===================================
+
+Progress: 1/18 experiments
+
+EXPERIMENT 1: Baseline Simple LSTM, lr=0.001, batch=32
+---------------------------------------------------
+Epoch 1/50
+833/833 [==============================] - 15s 15ms/step - loss: 4.2354 - rmse_metric: 1.5757 - val_loss: 0.8551 - val_rmse_metric: 0.7939 - lr: 0.0010
+Epoch 2/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.9029 - rmse_metric: 0.8810 - val_loss: 0.5654 - val_rmse_metric: 0.6571 - lr: 0.0010
+Epoch 3/50
+833/833 [==============================] - 11s 14ms/step - loss: 0.5370 - rmse_metric: 0.6966 - val_loss: 0.5196 - val_rmse_metric: 0.6172 - lr: 0.0010
+Epoch 4/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.4809 - rmse_metric: 0.6262 - val_loss: 0.4846 - val_rmse_metric: 0.5913 - lr: 0.0010
+Epoch 5/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.3405 - rmse_metric: 0.5641 - val_loss: 0.4653 - val_rmse_metric: 0.5711 - lr: 0.0010
+Epoch 6/50
+833/833 [==============================] - 12s 15ms/step - loss: 0.2990 - rmse_metric: 0.5273 - val_loss: 0.4276 - val_rmse_metric: 0.5460 - lr: 0.0010
+Epoch 7/50
+833/833 [==============================] - 15s 18ms/step - loss: 0.2706 - rmse_metric: 0.5043 - val_loss: 0.4151 - val_rmse_metric: 0.5297 - lr: 0.0010
+Epoch 8/50
+833/833 [==============================] - 13s 15ms/step - loss: 0.2517 - rmse_metric: 0.4846 - val_loss: 0.5455 - val_rmse_metric: 0.5571 - lr: 0.0010
+Epoch 9/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.2294 - rmse_metric: 0.4641 - val_loss: 0.3354 - val_rmse_metric: 0.4834 - lr: 0.0010
+Epoch 10/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.2180 - rmse_metric: 0.4509 - val_loss: 0.3654 - val_rmse_metric: 0.5007 - lr: 0.0010
+Epoch 11/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.1990 - rmse_metric: 0.4316 - val_loss: 0.3455 - val_rmse_metric: 0.4907 - lr: 0.0010
+Epoch 12/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.1853 - rmse_metric: 0.4155 - val_loss: 0.3439 - val_rmse_metric: 0.4762 - lr: 0.0010
+Epoch 13/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.1626 - rmse_metric: 0.3891 - val_loss: 0.3493 - val_rmse_metric: 0.4823 - lr: 3.0000e-04
+Epoch 14/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.1721 - rmse_metric: 0.3991 - val_loss: 0.3466 - val_rmse_metric: 0.4939 - lr: 3.0000e-04
+Epoch 15/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.1628 - rmse_metric: 0.3869 - val_loss: 0.3656 - val_rmse_metric: 0.4929 - lr: 3.0000e-04
+Training completed in 187.4s (15 epochs)
+   - Train RMSE: 0.46
+   - Validation RMSE: 0.58
+   - Overfitting ratio: 1.269
+   - New best model saved!
+Validation MSE: 4132.5320
+Validation RMSE: 64.2848
+
+Progress: 2/18 experiments
+
+EXPERIMENT 2: Simple LSTM, larger units, lr=0.005, batch=64
+---------------------------------------------------
+Epoch 1/50
+417/417 [==============================] - 13s 27ms/step - loss: 4198.2500 - rmse_metric: 12.7222 - val_loss: 217.8756 - val_rmse_metric: 8.9814 - lr: 0.0050
+Epoch 2/50
+417/417 [==============================] - 11s 27ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0050
+Epoch 3/50
+417/417 [==============================] - 11s 27ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0050
+Epoch 4/50
+417/417 [==============================] - 11s 27ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0050
+Epoch 5/50
+417/417 [==============================] - 11s 27ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0015
+Epoch 6/50
+417/417 [==============================] - 11s 26ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0015
+Epoch 7/50
+417/417 [==============================] - 11s 27ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0015
+Training completed in 81.2s (7 epochs)
+   - Train RMSE: 37.14
+   - Validation RMSE: 14.76
+   - Overfitting ratio: 0.397
+Validation MSE: 2684477.2486
+Validation RMSE: 1638.4374
+
+Progress: 3/18 experiments
+
+EXPERIMENT 3: Simple LSTM, MAE loss, lr=0.0005, batch=16
+---------------------------------------------------
+Epoch 1/50
+1666/1666 [==============================] - 44s 25ms/step - loss: 313.4227 - rmse_metric: 629.9407 - val_loss: 49.6154 - val_rmse_metric: 54.5014 - lr: 5.0000e-04
+Epoch 2/50
+1666/1666 [==============================] - 43s 26ms/step - loss: 27.3920 - rmse_metric: 48.9063 - val_loss: 17.9256 - val_rmse_metric: 19.5392 - lr: 5.0000e-04
+Epoch 3/50
+1666/1666 [==============================] - 43s 26ms/step - loss: 18.2282 - rmse_metric: 33.4435 - val_loss: 39.4490 - val_rmse_metric: 43.0744 - lr: 5.0000e-04
+Epoch 4/50
+1666/1666 [==============================] - 48s 29ms/step - loss: 14.0887 - rmse_metric: 26.0040 - val_loss: 9.7003 - val_rmse_metric: 10.7540 - lr: 5.0000e-04
+Epoch 5/50
+1666/1666 [==============================] - 47s 28ms/step - loss: 10.3853 - rmse_metric: 18.5570 - val_loss: 3.4604 - val_rmse_metric: 3.8940 - lr: 5.0000e-04
+Epoch 6/50
+1666/1666 [==============================] - 46s 28ms/step - loss: 5.4515 - rmse_metric: 9.3760 - val_loss: 0.7281 - val_rmse_metric: 0.7958 - lr: 5.0000e-04
+Epoch 7/50
+1666/1666 [==============================] - 45s 27ms/step - loss: 3.2933 - rmse_metric: 5.3846 - val_loss: 1.1566 - val_rmse_metric: 1.3012 - lr: 5.0000e-04
+Epoch 8/50
+1666/1666 [==============================] - 45s 27ms/step - loss: 2.3534 - rmse_metric: 3.7577 - val_loss: 2.2659 - val_rmse_metric: 2.4692 - lr: 5.0000e-04
+Epoch 9/50
+1666/1666 [==============================] - 46s 27ms/step - loss: 393.1750 - rmse_metric: 916.2734 - val_loss: 36.4186 - val_rmse_metric: 40.0364 - lr: 5.0000e-04
+Epoch 10/50
+1666/1666 [==============================] - 55s 33ms/step - loss: 42.8604 - rmse_metric: 71.9172 - val_loss: 2.9944 - val_rmse_metric: 3.7247 - lr: 1.5000e-04
+Epoch 11/50
+1666/1666 [==============================] - 52s 31ms/step - loss: 2.6937 - rmse_metric: 4.5378 - val_loss: 1.6722 - val_rmse_metric: 2.2026 - lr: 1.5000e-04
+Epoch 12/50
+1666/1666 [==============================] - 51s 31ms/step - loss: 1.8615 - rmse_metric: 2.9975 - val_loss: 0.9831 - val_rmse_metric: 1.1637 - lr: 1.5000e-04
+Training completed in 564.1s (12 epochs)
+   - Train RMSE: 1.01
+   - Validation RMSE: 0.97
+   - Overfitting ratio: 0.960
+Validation MSE: 11652.1181
+Validation RMSE: 107.9450
+
+Progress: 4/18 experiments
+
+EXPERIMENT 4: Deep LSTM [64,32], lr=0.001, dropout=0.2
+---------------------------------------------------
+Epoch 1/50
+833/833 [==============================] - 38s 39ms/step - loss: 1093871872.0000 - rmse_metric: 5480.9854 - val_loss: 6691.1050 - val_rmse_metric: 65.1732 - lr: 0.0010
+Epoch 2/50
+833/833 [==============================] - 31s 37ms/step - loss: 3700470.7500 - rmse_metric: 1577.6729 - val_loss: 1290.1125 - val_rmse_metric: 27.9878 - lr: 0.0010
+Epoch 3/50
+833/833 [==============================] - 30s 36ms/step - loss: 813542.5000 - rmse_metric: 691.8318 - val_loss: 89310.8047 - val_rmse_metric: 222.3450 - lr: 0.0010
+Epoch 4/50
+833/833 [==============================] - 30s 36ms/step - loss: 75514.7500 - rmse_metric: 160.0950 - val_loss: 892.0536 - val_rmse_metric: 21.9451 - lr: 0.0010
+Epoch 5/50
+833/833 [==============================] - 31s 37ms/step - loss: 15920.3027 - rmse_metric: 69.3872 - val_loss: 2.8815 - val_rmse_metric: 1.3994 - lr: 0.0010
+Epoch 6/50
+833/833 [==============================] - 31s 37ms/step - loss: 1890.2294 - rmse_metric: 27.4593 - val_loss: 13.7007 - val_rmse_metric: 2.9357 - lr: 0.0010
+Epoch 7/50
+833/833 [==============================] - 29s 35ms/step - loss: 10992.3223 - rmse_metric: 45.5925 - val_loss: 27.5325 - val_rmse_metric: 4.1114 - lr: 0.0010
+Epoch 8/50
+833/833 [==============================] - 30s 36ms/step - loss: 441.2937 - rmse_metric: 11.7847 - val_loss: 3.9784 - val_rmse_metric: 1.6149 - lr: 0.0010
+Epoch 9/50
+833/833 [==============================] - 29s 35ms/step - loss: 518.4439 - rmse_metric: 11.4232 - val_loss: 21.7012 - val_rmse_metric: 3.6831 - lr: 3.0000e-04
+Epoch 10/50
+833/833 [==============================] - 29s 34ms/step - loss: 1803.0460 - rmse_metric: 13.1916 - val_loss: 1.9103 - val_rmse_metric: 1.1225 - lr: 3.0000e-04
+Epoch 11/50
+833/833 [==============================] - 35s 41ms/step - loss: 817.0961 - rmse_metric: 8.2476 - val_loss: 0.8883 - val_rmse_metric: 0.7624 - lr: 3.0000e-04
+Epoch 12/50
+833/833 [==============================] - 30s 35ms/step - loss: 337.9480 - rmse_metric: 9.5063 - val_loss: 3.4222 - val_rmse_metric: 1.4936 - lr: 3.0000e-04
+Epoch 13/50
+833/833 [==============================] - 29s 35ms/step - loss: 1652.7368 - rmse_metric: 11.8592 - val_loss: 4539.0728 - val_rmse_metric: 50.3730 - lr: 3.0000e-04
+Epoch 14/50
+833/833 [==============================] - 29s 35ms/step - loss: 237.2556 - rmse_metric: 6.2704 - val_loss: 1.1575 - val_rmse_metric: 0.8432 - lr: 3.0000e-04
+Epoch 15/50
+833/833 [==============================] - 39s 46ms/step - loss: 154.9212 - rmse_metric: 4.3269 - val_loss: 5.2699 - val_rmse_metric: 1.8403 - lr: 9.0000e-05
+Epoch 16/50
+833/833 [==============================] - 36s 43ms/step - loss: 79.5873 - rmse_metric: 3.4692 - val_loss: 1.6320 - val_rmse_metric: 1.0276 - lr: 9.0000e-05
+Epoch 17/50
+833/833 [==============================] - 36s 43ms/step - loss: 74.6314 - rmse_metric: 3.6041 - val_loss: 2.1726 - val_rmse_metric: 1.2250 - lr: 9.0000e-05
+Training completed in 541.7s (17 epochs)
+   - Train RMSE: 0.90
+   - Validation RMSE: 0.94
+   - Overfitting ratio: 1.052
+Validation MSE: 10944.4054
+Validation RMSE: 104.6155
+
+Progress: 5/18 experiments
+
+EXPERIMENT 5: Deep LSTM [128,64,32], lr=0.0008, dropout=0.3
+---------------------------------------------------
+Epoch 1/50
+417/417 [==============================] - 70s 149ms/step - loss: 23919990.0000 - rmse_metric: 2579.4590 - val_loss: 1211338.3750 - val_rmse_metric: 728.0284 - lr: 8.0000e-04
+Epoch 2/50
+417/417 [==============================] - 55s 132ms/step - loss: 1283600.7500 - rmse_metric: 855.7267 - val_loss: 229146.6250 - val_rmse_metric: 235.1849 - lr: 8.0000e-04
+Epoch 3/50
+417/417 [==============================] - 50s 119ms/step - loss: 321235.8125 - rmse_metric: 439.1054 - val_loss: 47243.2188 - val_rmse_metric: 156.4428 - lr: 8.0000e-04
+Epoch 4/50
+417/417 [==============================] - 58s 138ms/step - loss: 379302.9688 - rmse_metric: 473.0783 - val_loss: 118812.6172 - val_rmse_metric: 235.4036 - lr: 8.0000e-04
+Epoch 5/50
+417/417 [==============================] - 54s 129ms/step - loss: 201089.7812 - rmse_metric: 360.0510 - val_loss: 2751.9460 - val_rmse_metric: 15.1319 - lr: 8.0000e-04
+Epoch 6/50
+417/417 [==============================] - 50s 121ms/step - loss: 122293.0234 - rmse_metric: 274.5453 - val_loss: 327.5757 - val_rmse_metric: 9.8055 - lr: 8.0000e-04
+Epoch 7/50
+417/417 [==============================] - 47s 112ms/step - loss: 158413.0625 - rmse_metric: 294.8190 - val_loss: 1294.4486 - val_rmse_metric: 25.6835 - lr: 8.0000e-04
+Epoch 8/50
+417/417 [==============================] - 46s 111ms/step - loss: 40700.4258 - rmse_metric: 136.3805 - val_loss: 873.9952 - val_rmse_metric: 10.2433 - lr: 8.0000e-04
+Epoch 9/50
+417/417 [==============================] - 47s 113ms/step - loss: 19480.1035 - rmse_metric: 95.0425 - val_loss: 155.7822 - val_rmse_metric: 6.2542 - lr: 8.0000e-04
+Epoch 10/50
+417/417 [==============================] - 47s 114ms/step - loss: 14685.6904 - rmse_metric: 74.2953 - val_loss: 1020.9562 - val_rmse_metric: 22.5303 - lr: 8.0000e-04
+Epoch 11/50
+417/417 [==============================] - 47s 112ms/step - loss: 2746.7607 - rmse_metric: 29.0264 - val_loss: 58.3979 - val_rmse_metric: 5.2422 - lr: 8.0000e-04
+Epoch 12/50
+417/417 [==============================] - 48s 115ms/step - loss: 9865.7393 - rmse_metric: 45.2034 - val_loss: 18.9544 - val_rmse_metric: 2.7648 - lr: 8.0000e-04
+Epoch 13/50
+417/417 [==============================] - 48s 114ms/step - loss: 12900.9404 - rmse_metric: 38.1719 - val_loss: 232.5818 - val_rmse_metric: 10.6232 - lr: 8.0000e-04
+Epoch 14/50
+417/417 [==============================] - 47s 113ms/step - loss: 3647.2800 - rmse_metric: 33.3752 - val_loss: 92.5897 - val_rmse_metric: 6.8610 - lr: 8.0000e-04
+Epoch 15/50
+417/417 [==============================] - 48s 115ms/step - loss: 10144.2197 - rmse_metric: 40.5533 - val_loss: 174.3400 - val_rmse_metric: 9.3897 - lr: 8.0000e-04
+Epoch 16/50
+417/417 [==============================] - 51s 122ms/step - loss: 19856.7969 - rmse_metric: 50.8150 - val_loss: 37.9467 - val_rmse_metric: 3.3758 - lr: 2.4000e-04
+Epoch 17/50
+417/417 [==============================] - 51s 121ms/step - loss: 6576.6934 - rmse_metric: 34.6400 - val_loss: 2.8357 - val_rmse_metric: 1.2348 - lr: 2.4000e-04
+Epoch 18/50
+417/417 [==============================] - 50s 120ms/step - loss: 5126.8247 - rmse_metric: 28.5904 - val_loss: 7.8727 - val_rmse_metric: 1.5538 - lr: 2.4000e-04
+Epoch 19/50
+417/417 [==============================] - 50s 120ms/step - loss: 2449.4160 - rmse_metric: 25.8860 - val_loss: 49.3527 - val_rmse_metric: 4.9511 - lr: 2.4000e-04
+Epoch 20/50
+417/417 [==============================] - 55s 132ms/step - loss: 8619.4951 - rmse_metric: 29.1587 - val_loss: 1.2275 - val_rmse_metric: 0.8823 - lr: 2.4000e-04
+Epoch 21/50
+417/417 [==============================] - 52s 126ms/step - loss: 9572.5342 - rmse_metric: 30.7125 - val_loss: 35.5449 - val_rmse_metric: 4.1615 - lr: 2.4000e-04
+Epoch 22/50
+417/417 [==============================] - 48s 115ms/step - loss: 5240.8198 - rmse_metric: 26.7769 - val_loss: 50.3704 - val_rmse_metric: 4.9061 - lr: 2.4000e-04
+Epoch 23/50
+417/417 [==============================] - 48s 115ms/step - loss: 3337.5955 - rmse_metric: 23.7760 - val_loss: 35.5138 - val_rmse_metric: 4.1277 - lr: 2.4000e-04
+Epoch 24/50
+417/417 [==============================] - 50s 119ms/step - loss: 3600.6377 - rmse_metric: 24.3796 - val_loss: 1.0869 - val_rmse_metric: 0.8796 - lr: 7.2000e-05
+Epoch 25/50
+417/417 [==============================] - 54s 128ms/step - loss: 1878.9258 - rmse_metric: 20.3105 - val_loss: 59.3327 - val_rmse_metric: 5.3343 - lr: 7.2000e-05
+Epoch 26/50
+417/417 [==============================] - 69s 165ms/step - loss: 5119.3018 - rmse_metric: 21.8858 - val_loss: 23.6910 - val_rmse_metric: 3.2798 - lr: 7.2000e-05
+Epoch 27/50
+417/417 [==============================] - 55s 131ms/step - loss: 2162.8130 - rmse_metric: 18.1872 - val_loss: 1.6270 - val_rmse_metric: 1.0185 - lr: 7.2000e-05
+Epoch 28/50
+417/417 [==============================] - 50s 121ms/step - loss: 3068.4304 - rmse_metric: 19.1947 - val_loss: 1.7031 - val_rmse_metric: 0.9615 - lr: 2.1600e-05
+Epoch 29/50
+417/417 [==============================] - 43s 104ms/step - loss: 2054.6863 - rmse_metric: 15.0354 - val_loss: 0.9566 - val_rmse_metric: 0.8208 - lr: 2.1600e-05
+Epoch 30/50
+417/417 [==============================] - 44s 106ms/step - loss: 3755.2312 - rmse_metric: 19.4384 - val_loss: 0.9235 - val_rmse_metric: 0.8047 - lr: 2.1600e-05
+Epoch 31/50
+417/417 [==============================] - 51s 123ms/step - loss: 2922.5393 - rmse_metric: 17.5964 - val_loss: 2.6306 - val_rmse_metric: 1.1174 - lr: 2.1600e-05
+Epoch 32/50
+417/417 [==============================] - 51s 123ms/step - loss: 1037.1365 - rmse_metric: 13.9784 - val_loss: 1.3138 - val_rmse_metric: 0.9763 - lr: 2.1600e-05
+Epoch 33/50
+417/417 [==============================] - 48s 116ms/step - loss: 4871.2188 - rmse_metric: 17.1838 - val_loss: 104.1747 - val_rmse_metric: 6.9047 - lr: 2.1600e-05
+Epoch 34/50
+417/417 [==============================] - 52s 125ms/step - loss: 19649.2441 - rmse_metric: 26.2349 - val_loss: 1.0058 - val_rmse_metric: 0.8614 - lr: 6.4800e-06
+Epoch 35/50
+417/417 [==============================] - 48s 115ms/step - loss: 2710.5801 - rmse_metric: 15.0098 - val_loss: 1.2887 - val_rmse_metric: 0.9546 - lr: 6.4800e-06
+Epoch 36/50
+417/417 [==============================] - 49s 117ms/step - loss: 1929.3490 - rmse_metric: 13.2795 - val_loss: 0.9331 - val_rmse_metric: 0.8209 - lr: 6.4800e-06
+Training completed in 1834.3s (36 epochs)
+   - Train RMSE: 1.14
+   - Validation RMSE: 0.96
+   - Overfitting ratio: 0.846
+Validation MSE: 11378.0985
+Validation RMSE: 106.6682
+
+Progress: 6/18 experiments
+
+EXPERIMENT 6: Deep LSTM [32,16], RMSprop, lr=0.002, batch=128
+---------------------------------------------------
+Epoch 1/50
+209/209 [==============================] - 13s 48ms/step - loss: 8525.1650 - rmse_metric: 11.0991 - val_loss: 1.2015 - val_rmse_metric: 0.9802 - lr: 0.0020
+Epoch 2/50
+209/209 [==============================] - 9s 41ms/step - loss: 0.6205 - rmse_metric: 0.7627 - val_loss: 1.0107 - val_rmse_metric: 0.7665 - lr: 0.0020
+Epoch 3/50
+209/209 [==============================] - 8s 40ms/step - loss: 0.3318 - rmse_metric: 0.5604 - val_loss: 0.3810 - val_rmse_metric: 0.5505 - lr: 0.0020
+Epoch 4/50
+209/209 [==============================] - 9s 42ms/step - loss: 0.2669 - rmse_metric: 0.5083 - val_loss: 0.4562 - val_rmse_metric: 0.5932 - lr: 0.0020
+Epoch 5/50
+209/209 [==============================] - 8s 40ms/step - loss: 0.2343 - rmse_metric: 0.4769 - val_loss: 0.5247 - val_rmse_metric: 0.6120 - lr: 0.0020
+Epoch 6/50
+209/209 [==============================] - 9s 41ms/step - loss: 0.2050 - rmse_metric: 0.4446 - val_loss: 0.4962 - val_rmse_metric: 0.6074 - lr: 0.0020
+Epoch 7/50
+209/209 [==============================] - 9s 42ms/step - loss: 0.1545 - rmse_metric: 0.3871 - val_loss: 0.3870 - val_rmse_metric: 0.5428 - lr: 6.0000e-04
+Epoch 8/50
+209/209 [==============================] - 9s 41ms/step - loss: 0.1435 - rmse_metric: 0.3739 - val_loss: 0.3978 - val_rmse_metric: 0.5472 - lr: 6.0000e-04
+Epoch 9/50
+209/209 [==============================] - 9s 42ms/step - loss: 0.1365 - rmse_metric: 0.3645 - val_loss: 0.3965 - val_rmse_metric: 0.5462 - lr: 6.0000e-04
+Training completed in 84.2s (9 epochs)
+   - Train RMSE: 0.48
+   - Validation RMSE: 0.62
+   - Overfitting ratio: 1.274
+Validation MSE: 4693.9676
+Validation RMSE: 68.5125
+
+Progress: 7/18 experiments
+
+EXPERIMENT 7: Bidirectional LSTM, 64 units, lr=0.001
+---------------------------------------------------
+Epoch 1/50
+833/833 [==============================] - 29s 28ms/step - loss: 9126888.0000 - rmse_metric: 1176.3032 - val_loss: 2191.2346 - val_rmse_metric: 35.0265 - lr: 0.0010
+Epoch 2/50
+833/833 [==============================] - 22s 26ms/step - loss: 36500.7227 - rmse_metric: 171.4938 - val_loss: 1187.3983 - val_rmse_metric: 27.7408 - lr: 0.0010
+Epoch 3/50
+833/833 [==============================] - 23s 27ms/step - loss: 12742.0020 - rmse_metric: 104.1881 - val_loss: 960.3910 - val_rmse_metric: 24.0966 - lr: 0.0010
+Epoch 4/50
+833/833 [==============================] - 22s 26ms/step - loss: 8097.6699 - rmse_metric: 80.3221 - val_loss: 281.8120 - val_rmse_metric: 12.0450 - lr: 0.0010
+Epoch 5/50
+833/833 [==============================] - 22s 26ms/step - loss: 17543204.0000 - rmse_metric: 369.4365 - val_loss: 164.3085 - val_rmse_metric: 8.1024 - lr: 0.0010
+Epoch 6/50
+833/833 [==============================] - 22s 26ms/step - loss: 1463.7484 - rmse_metric: 35.2717 - val_loss: 16.9862 - val_rmse_metric: 2.9558 - lr: 0.0010
+Epoch 7/50
+833/833 [==============================] - 22s 27ms/step - loss: 528.4962 - rmse_metric: 20.3932 - val_loss: 13.6569 - val_rmse_metric: 2.7156 - lr: 0.0010
+Epoch 8/50
+833/833 [==============================] - 22s 26ms/step - loss: 280.7571 - rmse_metric: 15.2401 - val_loss: 7.5267 - val_rmse_metric: 1.8739 - lr: 0.0010
+Epoch 9/50
+833/833 [==============================] - 22s 27ms/step - loss: 156.1695 - rmse_metric: 11.3300 - val_loss: 3.0061 - val_rmse_metric: 1.2412 - lr: 0.0010
+Epoch 10/50
+833/833 [==============================] - 22s 26ms/step - loss: 133.9922 - rmse_metric: 8.7273 - val_loss: 1.5006 - val_rmse_metric: 0.8508 - lr: 0.0010
+Epoch 11/50
+833/833 [==============================] - 24s 28ms/step - loss: 47.5475 - rmse_metric: 5.9282 - val_loss: 1.1185 - val_rmse_metric: 0.7879 - lr: 0.0010
+Epoch 12/50
+833/833 [==============================] - 21s 25ms/step - loss: 23.8369 - rmse_metric: 4.0657 - val_loss: 0.9595 - val_rmse_metric: 0.7557 - lr: 0.0010
+Epoch 13/50
+833/833 [==============================] - 21s 25ms/step - loss: 11.1741 - rmse_metric: 2.6989 - val_loss: 0.8711 - val_rmse_metric: 0.7356 - lr: 0.0010
+Epoch 14/50
+833/833 [==============================] - 21s 25ms/step - loss: 7.1842 - rmse_metric: 2.1218 - val_loss: 0.8535 - val_rmse_metric: 0.7290 - lr: 0.0010
+Epoch 15/50
+833/833 [==============================] - 21s 25ms/step - loss: 6.5354 - rmse_metric: 1.8384 - val_loss: 0.8435 - val_rmse_metric: 0.7256 - lr: 0.0010
+Epoch 16/50
+833/833 [==============================] - 21s 25ms/step - loss: 3.2911 - rmse_metric: 1.4325 - val_loss: 0.8379 - val_rmse_metric: 0.7240 - lr: 0.0010
+Epoch 17/50
+833/833 [==============================] - 21s 25ms/step - loss: 2.0042 - rmse_metric: 1.1487 - val_loss: 0.8350 - val_rmse_metric: 0.7242 - lr: 0.0010
+Epoch 18/50
+833/833 [==============================] - 21s 25ms/step - loss: 1.2833 - rmse_metric: 0.9755 - val_loss: 0.8297 - val_rmse_metric: 0.7247 - lr: 0.0010
+Epoch 19/50
+833/833 [==============================] - 21s 25ms/step - loss: 32341490.0000 - rmse_metric: 515.6233 - val_loss: 502.4988 - val_rmse_metric: 15.4188 - lr: 0.0010
+Epoch 20/50
+833/833 [==============================] - 21s 25ms/step - loss: 289072.4688 - rmse_metric: 101.4267 - val_loss: 56.2210 - val_rmse_metric: 5.6616 - lr: 0.0010
+Epoch 21/50
+833/833 [==============================] - 21s 25ms/step - loss: 1278.1300 - rmse_metric: 26.2896 - val_loss: 9.4306 - val_rmse_metric: 2.5588 - lr: 0.0010
+Epoch 22/50
+833/833 [==============================] - 21s 26ms/step - loss: 637.9252 - rmse_metric: 19.4049 - val_loss: 6.2420 - val_rmse_metric: 2.1073 - lr: 3.0000e-04
+Epoch 23/50
+833/833 [==============================] - 28s 34ms/step - loss: 621.7451 - rmse_metric: 18.7562 - val_loss: 11.5153 - val_rmse_metric: 2.8800 - lr: 3.0000e-04
+Epoch 24/50
+833/833 [==============================] - 28s 34ms/step - loss: 439.9667 - rmse_metric: 16.6349 - val_loss: 8.6989 - val_rmse_metric: 2.3959 - lr: 3.0000e-04
+Training completed in 540.9s (24 epochs)
+   - Train RMSE: 0.82
+   - Validation RMSE: 0.91
+   - Overfitting ratio: 1.111
+Validation MSE: 10222.8934
+Validation RMSE: 101.1083
+
+Progress: 8/18 experiments
+
+EXPERIMENT 8: Bidirectional LSTM, Huber loss, lr=0.003
+---------------------------------------------------
+Epoch 1/50
+417/417 [==============================] - 18s 31ms/step - loss: 32.7233 - rmse_metric: 75.8280 - val_loss: 0.3359 - val_rmse_metric: 0.7998 - lr: 0.0030
+Epoch 2/50
+417/417 [==============================] - 12s 29ms/step - loss: 0.6868 - rmse_metric: 2.6983 - val_loss: 0.3138 - val_rmse_metric: 0.7587 - lr: 0.0030
+Epoch 3/50
+417/417 [==============================] - 12s 28ms/step - loss: 0.3657 - rmse_metric: 1.2183 - val_loss: 0.3147 - val_rmse_metric: 0.7568 - lr: 0.0030
+Epoch 4/50
+417/417 [==============================] - 10s 24ms/step - loss: 0.3174 - rmse_metric: 1.0292 - val_loss: 0.3135 - val_rmse_metric: 0.7559 - lr: 0.0030
+Epoch 5/50
+417/417 [==============================] - 10s 25ms/step - loss: 0.2816 - rmse_metric: 0.8764 - val_loss: 0.3152 - val_rmse_metric: 0.7567 - lr: 0.0030
+Epoch 6/50
+417/417 [==============================] - 11s 26ms/step - loss: 0.2673 - rmse_metric: 0.8272 - val_loss: 0.3151 - val_rmse_metric: 0.7577 - lr: 0.0030
+Epoch 7/50
+417/417 [==============================] - 10s 24ms/step - loss: 0.2628 - rmse_metric: 0.8176 - val_loss: 0.3134 - val_rmse_metric: 0.7559 - lr: 0.0030
+Epoch 8/50
+417/417 [==============================] - 12s 28ms/step - loss: 0.2583 - rmse_metric: 0.8094 - val_loss: 0.3154 - val_rmse_metric: 0.7576 - lr: 9.0000e-04
+Epoch 9/50
+417/417 [==============================] - 11s 26ms/step - loss: 0.2588 - rmse_metric: 0.8110 - val_loss: 0.3157 - val_rmse_metric: 0.7580 - lr: 9.0000e-04
+Epoch 10/50
+417/417 [==============================] - 10s 25ms/step - loss: 0.2571 - rmse_metric: 0.8030 - val_loss: 0.3150 - val_rmse_metric: 0.7574 - lr: 9.0000e-04
+Epoch 11/50
+417/417 [==============================] - 10s 24ms/step - loss: 0.2568 - rmse_metric: 0.8047 - val_loss: 0.3151 - val_rmse_metric: 0.7575 - lr: 2.7000e-04
+Epoch 12/50
+417/417 [==============================] - 11s 26ms/step - loss: 0.2560 - rmse_metric: 0.8054 - val_loss: 0.3150 - val_rmse_metric: 0.7574 - lr: 2.7000e-04
+Epoch 13/50
+417/417 [==============================] - 10s 24ms/step - loss: 0.2568 - rmse_metric: 0.8052 - val_loss: 0.3149 - val_rmse_metric: 0.7572 - lr: 2.7000e-04
+Training completed in 147.2s (13 epochs)
+   - Train RMSE: 0.81
+   - Validation RMSE: 0.92
+   - Overfitting ratio: 1.133
+Validation MSE: 10441.1349
+Validation RMSE: 102.1819
+
+Progress: 9/18 experiments
+
+EXPERIMENT 9: Bidirectional LSTM, SGD optimizer, lr=0.01
+---------------------------------------------------
+Epoch 1/50
+1666/1666 [==============================] - 104s 60ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0100
+Epoch 2/50
+1666/1666 [==============================] - 121s 73ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0100
+Epoch 3/50
+1666/1666 [==============================] - 119s 72ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0100
+Epoch 4/50
+1666/1666 [==============================] - 119s 72ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0030
+Epoch 5/50
+1666/1666 [==============================] - 118s 71ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0030
+Epoch 6/50
+1666/1666 [==============================] - 116s 70ms/step - loss: nan - rmse_metric: nan - val_loss: nan - val_rmse_metric: nan - lr: 0.0030
+Training completed in 698.7s (6 epochs)
+   - Train RMSE: nan
+   - Validation RMSE: nan
+   - Overfitting ratio: nan
+Validation MSE: nan
+Validation RMSE: nan
+
+Progress: 10/18 experiments
+
+EXPERIMENT 10: GRU model [64,32], baseline configuration
+----------------------------------------------------
+Epoch 1/50
+833/833 [==============================] - 57s 60ms/step - loss: 0.3541 - rmse_metric: 0.5730 - val_loss: 0.3896 - val_rmse_metric: 0.4989 - lr: 0.0010
+Epoch 2/50
+833/833 [==============================] - 48s 58ms/step - loss: 0.2251 - rmse_metric: 0.4570 - val_loss: 0.3651 - val_rmse_metric: 0.5026 - lr: 0.0010
+Epoch 3/50
+833/833 [==============================] - 50s 60ms/step - loss: 0.1846 - rmse_metric: 0.4146 - val_loss: 0.3123 - val_rmse_metric: 0.4632 - lr: 0.0010
+Epoch 4/50
+833/833 [==============================] - 49s 59ms/step - loss: 0.1582 - rmse_metric: 0.3835 - val_loss: 0.3307 - val_rmse_metric: 0.4692 - lr: 0.0010
+Epoch 5/50
+833/833 [==============================] - 49s 58ms/step - loss: 0.1381 - rmse_metric: 0.3570 - val_loss: 0.3552 - val_rmse_metric: 0.4975 - lr: 0.0010
+Epoch 6/50
+833/833 [==============================] - 52s 62ms/step - loss: 0.1256 - rmse_metric: 0.3374 - val_loss: 0.3508 - val_rmse_metric: 0.4884 - lr: 0.0010
+Epoch 7/50
+833/833 [==============================] - 55s 65ms/step - loss: 0.1059 - rmse_metric: 0.3110 - val_loss: 0.3579 - val_rmse_metric: 0.4838 - lr: 3.0000e-04
+Epoch 8/50
+833/833 [==============================] - 50s 60ms/step - loss: 0.0992 - rmse_metric: 0.3011 - val_loss: 0.3524 - val_rmse_metric: 0.4834 - lr: 3.0000e-04
+Epoch 9/50
+833/833 [==============================] - 49s 59ms/step - loss: 0.0965 - rmse_metric: 0.2973 - val_loss: 0.3629 - val_rmse_metric: 0.4885 - lr: 3.0000e-04
+Training completed in 461.0s (9 epochs)
+   - Train RMSE: 0.37
+   - Validation RMSE: 0.56
+   - Overfitting ratio: 1.500
+   - New best model saved!
+Validation MSE: 3848.3674
+Validation RMSE: 62.0352
+
+Progress: 11/18 experiments
+
+EXPERIMENT 11: GRU model [128,64], lr=0.0005, dropout=0.3
+----------------------------------------------------
+Epoch 1/50
+417/417 [==============================] - 72s 155ms/step - loss: 0.4313 - rmse_metric: 0.6413 - val_loss: 0.3770 - val_rmse_metric: 0.5290 - lr: 5.0000e-04
+Epoch 2/50
+417/417 [==============================] - 54s 131ms/step - loss: 0.2665 - rmse_metric: 0.5063 - val_loss: 0.3662 - val_rmse_metric: 0.5249 - lr: 5.0000e-04
+Epoch 3/50
+417/417 [==============================] - 57s 136ms/step - loss: 0.2216 - rmse_metric: 0.4606 - val_loss: 0.3613 - val_rmse_metric: 0.5162 - lr: 5.0000e-04
+Epoch 4/50
+417/417 [==============================] - 54s 130ms/step - loss: 0.1919 - rmse_metric: 0.4280 - val_loss: 0.3473 - val_rmse_metric: 0.5004 - lr: 5.0000e-04
+Epoch 5/50
+417/417 [==============================] - 55s 132ms/step - loss: 0.1679 - rmse_metric: 0.4000 - val_loss: 0.3426 - val_rmse_metric: 0.5049 - lr: 5.0000e-04
+Epoch 6/50
+417/417 [==============================] - 60s 143ms/step - loss: 0.1493 - rmse_metric: 0.3765 - val_loss: 0.3584 - val_rmse_metric: 0.5156 - lr: 5.0000e-04
+Epoch 7/50
+417/417 [==============================] - 46s 111ms/step - loss: 0.1350 - rmse_metric: 0.3581 - val_loss: 0.3765 - val_rmse_metric: 0.5266 - lr: 5.0000e-04
+Epoch 8/50
+417/417 [==============================] - 32s 78ms/step - loss: 0.1280 - rmse_metric: 0.3485 - val_loss: 0.3701 - val_rmse_metric: 0.5309 - lr: 5.0000e-04
+Epoch 9/50
+417/417 [==============================] - 33s 78ms/step - loss: 0.1082 - rmse_metric: 0.3210 - val_loss: 0.3666 - val_rmse_metric: 0.5200 - lr: 1.5000e-04
+Epoch 10/50
+417/417 [==============================] - 34s 81ms/step - loss: 0.1042 - rmse_metric: 0.3146 - val_loss: 0.3625 - val_rmse_metric: 0.5246 - lr: 1.5000e-04
+Epoch 11/50
+417/417 [==============================] - 34s 81ms/step - loss: 0.1005 - rmse_metric: 0.3093 - val_loss: 0.3735 - val_rmse_metric: 0.5308 - lr: 1.5000e-04
+Training completed in 534.1s (11 epochs)
+   - Train RMSE: 0.39
+   - Validation RMSE: 0.59
+   - Overfitting ratio: 1.492
+Validation MSE: 4221.2299
+Validation RMSE: 64.9710
+
+Progress: 12/18 experiments
+
+EXPERIMENT 12: Single GRU, MAE loss, lr=0.002, batch=128
+----------------------------------------------------
+Epoch 1/50
+209/209 [==============================] - 10s 38ms/step - loss: 0.6371 - rmse_metric: 0.9093 - val_loss: 0.6492 - val_rmse_metric: 0.8238 - lr: 0.0020
+Epoch 2/50
+209/209 [==============================] - 7s 34ms/step - loss: 0.5888 - rmse_metric: 0.8429 - val_loss: 0.6487 - val_rmse_metric: 0.8246 - lr: 0.0020
+Epoch 3/50
+209/209 [==============================] - 7s 34ms/step - loss: 0.5878 - rmse_metric: 0.8433 - val_loss: 0.6517 - val_rmse_metric: 0.8300 - lr: 0.0020
+Epoch 4/50
+209/209 [==============================] - 7s 35ms/step - loss: 0.5879 - rmse_metric: 0.8428 - val_loss: 0.6521 - val_rmse_metric: 0.8308 - lr: 0.0020
+Epoch 5/50
+209/209 [==============================] - 7s 34ms/step - loss: 0.5877 - rmse_metric: 0.8418 - val_loss: 0.6518 - val_rmse_metric: 0.8304 - lr: 0.0020
+Epoch 6/50
+209/209 [==============================] - 7s 35ms/step - loss: 0.5874 - rmse_metric: 0.8424 - val_loss: 0.6484 - val_rmse_metric: 0.8239 - lr: 6.0000e-04
+Epoch 7/50
+209/209 [==============================] - 7s 35ms/step - loss: 0.5874 - rmse_metric: 0.8439 - val_loss: 0.6483 - val_rmse_metric: 0.8237 - lr: 6.0000e-04
+Epoch 8/50
+209/209 [==============================] - 8s 37ms/step - loss: 0.5874 - rmse_metric: 0.8441 - val_loss: 0.6492 - val_rmse_metric: 0.8255 - lr: 6.0000e-04
+Epoch 9/50
+209/209 [==============================] - 7s 36ms/step - loss: 0.5874 - rmse_metric: 0.8417 - val_loss: 0.6489 - val_rmse_metric: 0.8248 - lr: 6.0000e-04
+Epoch 10/50
+209/209 [==============================] - 7s 35ms/step - loss: 0.5873 - rmse_metric: 0.8410 - val_loss: 0.6492 - val_rmse_metric: 0.8254 - lr: 1.8000e-04
+Epoch 11/50
+209/209 [==============================] - 8s 38ms/step - loss: 0.5874 - rmse_metric: 0.8424 - val_loss: 0.6493 - val_rmse_metric: 0.8256 - lr: 1.8000e-04
+Epoch 12/50
+209/209 [==============================] - 8s 41ms/step - loss: 0.5873 - rmse_metric: 0.8443 - val_loss: 0.6486 - val_rmse_metric: 0.8242 - lr: 1.8000e-04
+Epoch 13/50
+209/209 [==============================] - 8s 37ms/step - loss: 0.5873 - rmse_metric: 0.8429 - val_loss: 0.6491 - val_rmse_metric: 0.8252 - lr: 5.4000e-05
+Experiment failed: operands could not be broadcast together with shapes (26646,) (1279008,) 
+
+Progress: 13/18 experiments
+
+EXPERIMENT 13: CNN-LSTM hybrid, 64 filters, kernel=3
+----------------------------------------------------
+Epoch 1/50
+833/833 [==============================] - 15s 16ms/step - loss: 0.5218 - rmse_metric: 0.6859 - val_loss: 0.4326 - val_rmse_metric: 0.5265 - lr: 0.0010
+Epoch 2/50
+833/833 [==============================] - 12s 15ms/step - loss: 0.3193 - rmse_metric: 0.5469 - val_loss: 0.3880 - val_rmse_metric: 0.5108 - lr: 0.0010
+Epoch 3/50
+833/833 [==============================] - 12s 14ms/step - loss: 0.2725 - rmse_metric: 0.5035 - val_loss: 0.3712 - val_rmse_metric: 0.4826 - lr: 0.0010
+Epoch 4/50
+833/833 [==============================] - 12s 15ms/step - loss: 0.2334 - rmse_metric: 0.4662 - val_loss: 0.3740 - val_rmse_metric: 0.4798 - lr: 0.0010
+Epoch 5/50
+833/833 [==============================] - 12s 15ms/step - loss: 0.2194 - rmse_metric: 0.4466 - val_loss: 0.4116 - val_rmse_metric: 0.5151 - lr: 0.0010
+Epoch 6/50
+833/833 [==============================] - 12s 15ms/step - loss: 0.1913 - rmse_metric: 0.4191 - val_loss: 0.4180 - val_rmse_metric: 0.5139 - lr: 0.0010
+Epoch 7/50
+833/833 [==============================] - 13s 15ms/step - loss: 0.1581 - rmse_metric: 0.3821 - val_loss: 0.3521 - val_rmse_metric: 0.4726 - lr: 3.0000e-04
+Epoch 8/50
+833/833 [==============================] - 13s 16ms/step - loss: 0.1484 - rmse_metric: 0.3691 - val_loss: 0.3823 - val_rmse_metric: 0.5042 - lr: 3.0000e-04
+Epoch 9/50
+833/833 [==============================] - 13s 15ms/step - loss: 0.1423 - rmse_metric: 0.3614 - val_loss: 0.3747 - val_rmse_metric: 0.4974 - lr: 3.0000e-04
+Epoch 10/50
+833/833 [==============================] - 13s 16ms/step - loss: 0.1368 - rmse_metric: 0.3535 - val_loss: 0.3700 - val_rmse_metric: 0.4970 - lr: 3.0000e-04
+Epoch 11/50
+833/833 [==============================] - 13s 16ms/step - loss: 0.1250 - rmse_metric: 0.3386 - val_loss: 0.3740 - val_rmse_metric: 0.4936 - lr: 9.0000e-05
+Epoch 12/50
+833/833 [==============================] - 13s 16ms/step - loss: 0.1239 - rmse_metric: 0.3367 - val_loss: 0.3728 - val_rmse_metric: 0.4943 - lr: 9.0000e-05
+Epoch 13/50
+833/833 [==============================] - 13s 16ms/step - loss: 0.1196 - rmse_metric: 0.3323 - val_loss: 0.3634 - val_rmse_metric: 0.4842 - lr: 9.0000e-05
+Training completed in 168.4s (13 epochs)
+   - Train RMSE: 0.36
+   - Validation RMSE: 0.59
+   - Overfitting ratio: 1.660
+Validation MSE: 4338.1213
+Validation RMSE: 65.8644
+
+Progress: 14/18 experiments
+
+EXPERIMENT 14: CNN-LSTM, 32 filters, kernel=5, lr=0.0015
+----------------------------------------------------
+Epoch 1/50
+417/417 [==============================] - 11s 21ms/step - loss: 0.5266 - rmse_metric: 0.7022 - val_loss: 0.4160 - val_rmse_metric: 0.5554 - lr: 0.0015
+Epoch 2/50
+417/417 [==============================] - 8s 19ms/step - loss: 0.3286 - rmse_metric: 0.5627 - val_loss: 0.3850 - val_rmse_metric: 0.5286 - lr: 0.0015
+Epoch 3/50
+417/417 [==============================] - 8s 19ms/step - loss: 0.2799 - rmse_metric: 0.5189 - val_loss: 0.4540 - val_rmse_metric: 0.5490 - lr: 0.0015
+Epoch 4/50
+417/417 [==============================] - 8s 19ms/step - loss: 0.2544 - rmse_metric: 0.4936 - val_loss: 0.4235 - val_rmse_metric: 0.5306 - lr: 0.0015
+Epoch 5/50
+417/417 [==============================] - 8s 18ms/step - loss: 0.2504 - rmse_metric: 0.4884 - val_loss: 0.4089 - val_rmse_metric: 0.5244 - lr: 0.0015
+Epoch 6/50
+417/417 [==============================] - 8s 19ms/step - loss: 0.2123 - rmse_metric: 0.4497 - val_loss: 0.3742 - val_rmse_metric: 0.5085 - lr: 4.5000e-04
+Epoch 7/50
+417/417 [==============================] - 9s 21ms/step - loss: 0.1990 - rmse_metric: 0.4372 - val_loss: 0.3623 - val_rmse_metric: 0.5006 - lr: 4.5000e-04
+Epoch 8/50
+417/417 [==============================] - 9s 21ms/step - loss: 0.1929 - rmse_metric: 0.4302 - val_loss: 0.3670 - val_rmse_metric: 0.5040 - lr: 4.5000e-04
+Epoch 9/50
+417/417 [==============================] - 8s 20ms/step - loss: 0.1839 - rmse_metric: 0.4196 - val_loss: 0.3628 - val_rmse_metric: 0.5036 - lr: 4.5000e-04
+Epoch 10/50
+417/417 [==============================] - 9s 22ms/step - loss: 0.1789 - rmse_metric: 0.4126 - val_loss: 0.4036 - val_rmse_metric: 0.5186 - lr: 4.5000e-04
+Epoch 11/50
+417/417 [==============================] - 9s 20ms/step - loss: 0.1735 - rmse_metric: 0.4069 - val_loss: 0.4121 - val_rmse_metric: 0.5221 - lr: 1.3500e-04
+Epoch 12/50
+417/417 [==============================] - 8s 20ms/step - loss: 0.1705 - rmse_metric: 0.4032 - val_loss: 0.4134 - val_rmse_metric: 0.5231 - lr: 1.3500e-04
+Epoch 13/50
+417/417 [==============================] - 9s 21ms/step - loss: 0.1667 - rmse_metric: 0.3995 - val_loss: 0.3955 - val_rmse_metric: 0.5152 - lr: 1.3500e-04
+Training completed in 110.9s (13 epochs)
+   - Train RMSE: 0.42
+   - Validation RMSE: 0.60
+   - Overfitting ratio: 1.424
+Validation MSE: 4463.3709
+Validation RMSE: 66.8085
+
+Progress: 15/18 experiments
+
+EXPERIMENT 15: CNN-LSTM, 128 filters, RMSprop, batch=16
+----------------------------------------------------
+Epoch 1/50
+1666/1666 [==============================] - 35s 20ms/step - loss: 0.3959 - rmse_metric: 0.5833 - val_loss: 0.3772 - val_rmse_metric: 0.5026 - lr: 0.0010
+Epoch 2/50
+1666/1666 [==============================] - 31s 19ms/step - loss: 0.2480 - rmse_metric: 0.4665 - val_loss: 0.6629 - val_rmse_metric: 0.5524 - lr: 0.0010
+Epoch 3/50
+1666/1666 [==============================] - 32s 19ms/step - loss: 0.2016 - rmse_metric: 0.4193 - val_loss: 0.3932 - val_rmse_metric: 0.4751 - lr: 0.0010
+Epoch 4/50
+1666/1666 [==============================] - 32s 19ms/step - loss: 0.1718 - rmse_metric: 0.3861 - val_loss: 0.4554 - val_rmse_metric: 0.5106 - lr: 0.0010
+Epoch 5/50
+1666/1666 [==============================] - 32s 19ms/step - loss: 0.1224 - rmse_metric: 0.3234 - val_loss: 0.3979 - val_rmse_metric: 0.4924 - lr: 3.0000e-04
+Epoch 6/50
+1666/1666 [==============================] - 31s 19ms/step - loss: 0.1085 - rmse_metric: 0.3036 - val_loss: 0.4085 - val_rmse_metric: 0.4892 - lr: 3.0000e-04
+Epoch 7/50
+1666/1666 [==============================] - 32s 19ms/step - loss: 0.1031 - rmse_metric: 0.2956 - val_loss: 0.4122 - val_rmse_metric: 0.4913 - lr: 3.0000e-04
+Training completed in 225.4s (7 epochs)
+   - Train RMSE: 0.51
+   - Validation RMSE: 0.61
+   - Overfitting ratio: 1.211
+Validation MSE: 4647.2007
+Validation RMSE: 68.1704
+
+Progress: 16/18 experiments
+
+EXPERIMENT 16: Deep LSTM [96,48], RMSE loss, lr=0.0012
+----------------------------------------------------
+Epoch 1/50
+556/556 [==============================] - 36s 59ms/step - loss: 35.0871 - rmse_metric: 35.0343 - val_loss: 1.0408 - val_rmse_metric: 1.0407 - lr: 0.0012
+Epoch 2/50
+556/556 [==============================] - 35s 63ms/step - loss: 3.2762 - rmse_metric: 3.2726 - val_loss: 1.0791 - val_rmse_metric: 1.0789 - lr: 0.0012
+Epoch 3/50
+556/556 [==============================] - 36s 64ms/step - loss: 2.0301 - rmse_metric: 2.0280 - val_loss: 0.7921 - val_rmse_metric: 0.7921 - lr: 0.0012
+Epoch 4/50
+556/556 [==============================] - 35s 63ms/step - loss: 1.4928 - rmse_metric: 1.5003 - val_loss: 0.7669 - val_rmse_metric: 0.7668 - lr: 0.0012
+Epoch 5/50
+556/556 [==============================] - 36s 65ms/step - loss: 1.5756 - rmse_metric: 1.5744 - val_loss: 0.9039 - val_rmse_metric: 0.9037 - lr: 0.0012
+Epoch 6/50
+556/556 [==============================] - 42s 75ms/step - loss: 1.3407 - rmse_metric: 1.3393 - val_loss: 0.7947 - val_rmse_metric: 0.7946 - lr: 0.0012
+Epoch 7/50
+556/556 [==============================] - 33s 60ms/step - loss: 1.2690 - rmse_metric: 1.2687 - val_loss: 0.8122 - val_rmse_metric: 0.8121 - lr: 0.0012
+Epoch 8/50
+556/556 [==============================] - 32s 57ms/step - loss: 0.8976 - rmse_metric: 0.8993 - val_loss: 0.7630 - val_rmse_metric: 0.7629 - lr: 3.6000e-04
+Epoch 9/50
+556/556 [==============================] - 29s 52ms/step - loss: 0.8824 - rmse_metric: 0.8847 - val_loss: 0.7699 - val_rmse_metric: 0.7698 - lr: 3.6000e-04
+Epoch 10/50
+556/556 [==============================] - 32s 58ms/step - loss: 0.8666 - rmse_metric: 0.8662 - val_loss: 0.7676 - val_rmse_metric: 0.7675 - lr: 3.6000e-04
+Epoch 11/50
+556/556 [==============================] - 31s 55ms/step - loss: 0.8462 - rmse_metric: 0.8458 - val_loss: 0.7845 - val_rmse_metric: 0.7843 - lr: 3.6000e-04
+Epoch 12/50
+556/556 [==============================] - 32s 58ms/step - loss: 0.8051 - rmse_metric: 0.8054 - val_loss: 0.7482 - val_rmse_metric: 0.7481 - lr: 1.0800e-04
+Epoch 13/50
+556/556 [==============================] - 33s 60ms/step - loss: 0.7831 - rmse_metric: 0.7833 - val_loss: 0.7507 - val_rmse_metric: 0.7506 - lr: 1.0800e-04
+Epoch 14/50
+556/556 [==============================] - 42s 76ms/step - loss: 0.7942 - rmse_metric: 0.7937 - val_loss: 0.7538 - val_rmse_metric: 0.7537 - lr: 1.0800e-04
+Epoch 15/50
+556/556 [==============================] - 38s 68ms/step - loss: 0.7791 - rmse_metric: 0.7787 - val_loss: 0.7477 - val_rmse_metric: 0.7476 - lr: 1.0800e-04
+Epoch 16/50
+556/556 [==============================] - 37s 67ms/step - loss: 0.7980 - rmse_metric: 0.7978 - val_loss: 0.7495 - val_rmse_metric: 0.7494 - lr: 1.0800e-04
+Epoch 17/50
+556/556 [==============================] - 34s 62ms/step - loss: 0.7853 - rmse_metric: 0.7848 - val_loss: 0.7589 - val_rmse_metric: 0.7588 - lr: 1.0800e-04
+Epoch 18/50
+556/556 [==============================] - 36s 65ms/step - loss: 0.7828 - rmse_metric: 0.7820 - val_loss: 0.7471 - val_rmse_metric: 0.7470 - lr: 1.0800e-04
+Epoch 19/50
+556/556 [==============================] - 39s 71ms/step - loss: 0.7682 - rmse_metric: 0.7682 - val_loss: 0.7426 - val_rmse_metric: 0.7425 - lr: 1.0800e-04
+Epoch 20/50
+556/556 [==============================] - 39s 70ms/step - loss: 0.7702 - rmse_metric: 0.7698 - val_loss: 0.7499 - val_rmse_metric: 0.7499 - lr: 1.0800e-04
+Epoch 21/50
+556/556 [==============================] - 38s 69ms/step - loss: 0.7709 - rmse_metric: 0.7715 - val_loss: 0.7518 - val_rmse_metric: 0.7518 - lr: 1.0800e-04
+Epoch 22/50
+556/556 [==============================] - 38s 68ms/step - loss: 0.7655 - rmse_metric: 0.7665 - val_loss: 0.7360 - val_rmse_metric: 0.7360 - lr: 1.0800e-04
+Epoch 23/50
+556/556 [==============================] - 34s 61ms/step - loss: 0.7398 - rmse_metric: 0.7401 - val_loss: 0.7311 - val_rmse_metric: 0.7310 - lr: 1.0800e-04
+Epoch 24/50
+556/556 [==============================] - 31s 56ms/step - loss: 0.7185 - rmse_metric: 0.7189 - val_loss: 0.7396 - val_rmse_metric: 0.7396 - lr: 1.0800e-04
+Epoch 25/50
+556/556 [==============================] - 31s 55ms/step - loss: 0.7155 - rmse_metric: 0.7153 - val_loss: 0.7279 - val_rmse_metric: 0.7279 - lr: 1.0800e-04
+Epoch 26/50
+556/556 [==============================] - 31s 55ms/step - loss: 0.7341 - rmse_metric: 0.7337 - val_loss: 0.7273 - val_rmse_metric: 0.7273 - lr: 1.0800e-04
+Epoch 27/50
+556/556 [==============================] - 31s 56ms/step - loss: 0.7032 - rmse_metric: 0.7026 - val_loss: 0.7276 - val_rmse_metric: 0.7276 - lr: 1.0800e-04
+Epoch 28/50
+556/556 [==============================] - 31s 55ms/step - loss: 0.7066 - rmse_metric: 0.7065 - val_loss: 0.7262 - val_rmse_metric: 0.7262 - lr: 1.0800e-04
+Epoch 29/50
+556/556 [==============================] - 30s 55ms/step - loss: 0.6853 - rmse_metric: 0.6850 - val_loss: 0.7312 - val_rmse_metric: 0.7312 - lr: 1.0800e-04
+Epoch 30/50
+556/556 [==============================] - 31s 57ms/step - loss: 0.6828 - rmse_metric: 0.6820 - val_loss: 0.7774 - val_rmse_metric: 0.7774 - lr: 1.0800e-04
+Epoch 31/50
+556/556 [==============================] - 31s 55ms/step - loss: 0.6800 - rmse_metric: 0.6808 - val_loss: 0.7173 - val_rmse_metric: 0.7173 - lr: 1.0800e-04
+Epoch 32/50
+556/556 [==============================] - 32s 57ms/step - loss: 0.6730 - rmse_metric: 0.6747 - val_loss: 0.7209 - val_rmse_metric: 0.7209 - lr: 1.0800e-04
+Epoch 33/50
+556/556 [==============================] - 31s 56ms/step - loss: 0.6589 - rmse_metric: 0.6585 - val_loss: 0.7168 - val_rmse_metric: 0.7168 - lr: 1.0800e-04
+Epoch 34/50
+556/556 [==============================] - 30s 54ms/step - loss: 0.6587 - rmse_metric: 0.6583 - val_loss: 0.7221 - val_rmse_metric: 0.7220 - lr: 1.0800e-04
+Epoch 35/50
+556/556 [==============================] - 30s 54ms/step - loss: 0.6534 - rmse_metric: 0.6528 - val_loss: 0.7211 - val_rmse_metric: 0.7211 - lr: 1.0800e-04
+Epoch 36/50
+556/556 [==============================] - 30s 55ms/step - loss: 0.6399 - rmse_metric: 0.6401 - val_loss: 0.7206 - val_rmse_metric: 0.7206 - lr: 1.0800e-04
+Epoch 37/50
+556/556 [==============================] - 33s 59ms/step - loss: 0.6249 - rmse_metric: 0.6250 - val_loss: 0.7181 - val_rmse_metric: 0.7181 - lr: 3.2400e-05
+Epoch 38/50
+556/556 [==============================] - 34s 61ms/step - loss: 0.6348 - rmse_metric: 0.6341 - val_loss: 0.7201 - val_rmse_metric: 0.7200 - lr: 3.2400e-05
+Epoch 39/50
+556/556 [==============================] - 33s 59ms/step - loss: 0.6232 - rmse_metric: 0.6233 - val_loss: 0.7232 - val_rmse_metric: 0.7231 - lr: 3.2400e-05
+Training completed in 1318.4s (39 epochs)
+   - Train RMSE: 0.66
+   - Validation RMSE: 0.84
+   - Overfitting ratio: 1.285
+Validation MSE: 8782.9056
+Validation RMSE: 93.7172
+
+Progress: 17/18 experiments
+
+EXPERIMENT 17: Attention LSTM, 64 units, baseline config
+----------------------------------------------------
+Epoch 1/50
+833/833 [==============================] - 35s 38ms/step - loss: 166.1093 - rmse_metric: 5.5618 - val_loss: 2.1201 - val_rmse_metric: 1.2178 - lr: 0.0010
+Epoch 2/50
+833/833 [==============================] - 30s 36ms/step - loss: 34.5194 - rmse_metric: 3.3698 - val_loss: 4.0348 - val_rmse_metric: 1.6318 - lr: 0.0010
+Epoch 3/50
+833/833 [==============================] - 30s 37ms/step - loss: 5.3280 - rmse_metric: 1.9672 - val_loss: 2.3897 - val_rmse_metric: 1.2967 - lr: 0.0010
+Epoch 4/50
+833/833 [==============================] - 30s 36ms/step - loss: 1.5329 - rmse_metric: 1.1325 - val_loss: 1.8558 - val_rmse_metric: 1.1195 - lr: 0.0010
+Epoch 5/50
+833/833 [==============================] - 32s 38ms/step - loss: 0.9026 - rmse_metric: 0.9135 - val_loss: 1.5086 - val_rmse_metric: 0.9927 - lr: 0.0010
+Epoch 6/50
+833/833 [==============================] - 34s 40ms/step - loss: 0.7886 - rmse_metric: 0.8597 - val_loss: 1.2366 - val_rmse_metric: 0.9475 - lr: 0.0010
+Epoch 7/50
+833/833 [==============================] - 34s 41ms/step - loss: 0.7270 - rmse_metric: 0.8313 - val_loss: 0.9765 - val_rmse_metric: 0.8260 - lr: 0.0010
+Epoch 8/50
+833/833 [==============================] - 34s 40ms/step - loss: 0.6978 - rmse_metric: 0.8136 - val_loss: 0.9453 - val_rmse_metric: 0.7833 - lr: 0.0010
+Epoch 9/50
+833/833 [==============================] - 33s 40ms/step - loss: 0.6892 - rmse_metric: 0.8100 - val_loss: 0.9941 - val_rmse_metric: 0.7975 - lr: 0.0010
+Epoch 10/50
+833/833 [==============================] - 33s 40ms/step - loss: 0.6801 - rmse_metric: 0.8029 - val_loss: 0.9330 - val_rmse_metric: 0.7929 - lr: 0.0010
+Epoch 11/50
+833/833 [==============================] - 33s 40ms/step - loss: 0.6757 - rmse_metric: 0.8016 - val_loss: 1.0222 - val_rmse_metric: 0.7968 - lr: 0.0010
+Epoch 12/50
+833/833 [==============================] - 33s 40ms/step - loss: 0.6861 - rmse_metric: 0.8076 - val_loss: 0.9817 - val_rmse_metric: 0.8392 - lr: 0.0010
+Epoch 13/50
+833/833 [==============================] - 33s 40ms/step - loss: 0.6708 - rmse_metric: 0.7989 - val_loss: 0.9914 - val_rmse_metric: 0.8199 - lr: 0.0010
+Epoch 14/50
+833/833 [==============================] - 33s 39ms/step - loss: 0.6690 - rmse_metric: 0.7988 - val_loss: 0.9942 - val_rmse_metric: 0.8177 - lr: 3.0000e-04
+Epoch 15/50
+833/833 [==============================] - 34s 41ms/step - loss: 0.6706 - rmse_metric: 0.7975 - val_loss: 0.9585 - val_rmse_metric: 0.8098 - lr: 3.0000e-04
+Epoch 16/50
+833/833 [==============================] - 34s 41ms/step - loss: 0.6695 - rmse_metric: 0.7978 - val_loss: 0.9710 - val_rmse_metric: 0.8157 - lr: 3.0000e-04
+Training completed in 528.3s (16 epochs)
+   - Train RMSE: 0.95
+   - Validation RMSE: 0.97
+   - Overfitting ratio: 1.012
+Validation MSE: 11495.2629
+Validation RMSE: 107.2160
+
+Progress: 18/18 experiments
+
+EXPERIMENT 18: Large Simple LSTM, 256 units, high dropout
+----------------------------------------------------
+Epoch 1/50
+3331/3331 [==============================] - 292s 86ms/step - loss: 31034038272.0000 - rmse_metric: 51144.9453 - val_loss: 400976.2500 - val_rmse_metric: 326.1587 - lr: 3.0000e-04
+Epoch 2/50
+3331/3331 [==============================] - 289s 87ms/step - loss: 5030426.5000 - rmse_metric: 1225.3890 - val_loss: 82976.3906 - val_rmse_metric: 168.2224 - lr: 3.0000e-04
+Epoch 3/50
+3331/3331 [==============================] - 285s 86ms/step - loss: 210900.9375 - rmse_metric: 343.0558 - val_loss: 3214.5330 - val_rmse_metric: 41.6358 - lr: 3.0000e-04
+Epoch 4/50
+3331/3331 [==============================] - 272s 82ms/step - loss: 71457.2500 - rmse_metric: 206.6440 - val_loss: 801.1332 - val_rmse_metric: 19.5807 - lr: 3.0000e-04
+Epoch 5/50
+3331/3331 [==============================] - 271s 81ms/step - loss: 473852.4062 - rmse_metric: 318.9023 - val_loss: 3447.2014 - val_rmse_metric: 38.9313 - lr: 3.0000e-04
+Epoch 6/50
+3331/3331 [==============================] - 316s 95ms/step - loss: 24252.6855 - rmse_metric: 124.1683 - val_loss: 659.4654 - val_rmse_metric: 19.6603 - lr: 3.0000e-04
+Epoch 7/50
+3331/3331 [==============================] - 309s 93ms/step - loss: 9853.8535 - rmse_metric: 77.8966 - val_loss: 269.4633 - val_rmse_metric: 12.2515 - lr: 3.0000e-04
+Epoch 8/50
+3331/3331 [==============================] - 264s 79ms/step - loss: 1583339.7500 - rmse_metric: 234.4302 - val_loss: 21553.7090 - val_rmse_metric: 51.0862 - lr: 3.0000e-04
+Epoch 9/50
+3331/3331 [==============================] - 305s 92ms/step - loss: 8679709.0000 - rmse_metric: 788.2130 - val_loss: 6177.2861 - val_rmse_metric: 50.7458 - lr: 3.0000e-04
+Epoch 10/50
+3331/3331 [==============================] - 315s 95ms/step - loss: 254759.2188 - rmse_metric: 306.7635 - val_loss: 435.8583 - val_rmse_metric: 14.9782 - lr: 3.0000e-04
+Epoch 11/50
+3331/3331 [==============================] - 271s 81ms/step - loss: 9612.6924 - rmse_metric: 83.1121 - val_loss: 241.9009 - val_rmse_metric: 10.8732 - lr: 9.0000e-05
+Epoch 12/50
+3331/3331 [==============================] - 295s 88ms/step - loss: 2431.0264 - rmse_metric: 40.1364 - val_loss: 36.1519 - val_rmse_metric: 4.6277 - lr: 9.0000e-05
+Epoch 13/50
+3331/3331 [==============================] - 337s 101ms/step - loss: 1886.5554 - rmse_metric: 31.8887 - val_loss: 427.8728 - val_rmse_metric: 12.1403 - lr: 9.0000e-05
+Epoch 14/50
+3331/3331 [==============================] - 295s 89ms/step - loss: 3493.3472 - rmse_metric: 42.7992 - val_loss: 374.2525 - val_rmse_metric: 13.1121 - lr: 9.0000e-05
+Epoch 15/50
+3331/3331 [==============================] - 285s 85ms/step - loss: 13457.1143 - rmse_metric: 66.1734 - val_loss: 1069.9467 - val_rmse_metric: 20.8148 - lr: 9.0000e-05
+Epoch 16/50
+3331/3331 [==============================] - 295s 89ms/step - loss: 11078.5342 - rmse_metric: 83.5857 - val_loss: 242.0274 - val_rmse_metric: 9.8892 - lr: 2.7000e-05
+Epoch 17/50
+3331/3331 [==============================] - 337s 101ms/step - loss: 2883.9504 - rmse_metric: 42.4377 - val_loss: 152.4764 - val_rmse_metric: 8.1570 - lr: 2.7000e-05
+Epoch 18/50
+3331/3331 [==============================] - 364s 109ms/step - loss: 472.1021 - rmse_metric: 16.9040 - val_loss: 52.5353 - val_rmse_metric: 4.3925 - lr: 2.7000e-05
+Training completed in 5398.0s (18 epochs)
+   - Train RMSE: 8.22
+   - Validation RMSE: 6.01
+   - Overfitting ratio: 0.731
+Validation MSE: 445427.6764
+Validation RMSE: 667.4037
+
+ALL EXPERIMENTS COMPLETED!
+Best validation RMSE: 0.56 (Experiment 10)
+Total experiments run: 17
+Comprehensive experimentation completed!
